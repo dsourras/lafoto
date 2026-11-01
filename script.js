@@ -222,8 +222,7 @@
       about: "Σχετικά", contact: "Επικοινωνία", menu: "Μενού", closeMenu: "Κλείσιμο",
       infoNav: "Πληροφορίες", navigation: "Πλοήγηση", categoryLabel: "Κατηγορία φωτογραφιών",
       heroTitle: "Η ορατή πλευρά του χρόνου.", discover: "Οι ιστορίες σας",
-      heroLandscapeAlt: "Ένα ζευγάρι στο φως των Μετεώρων",
-      heroPortraitAlt: "Το ζευγάρι περπατά ανάμεσα στα νεοκλασικά κτίρια",
+      heroImageAlt: "Το ζευγάρι μπροστά σε έναν σκούρο γκρι τοίχο, φωτογραφία Lafoto",
       portraitAlt: "Πορτρέτο του φωτογράφου της Lafoto",
       shuffle: "Ανανέωση φωτογραφιών", more: "Περισσότερες φωτογραφίες",
       behind: "Πίσω από τον φακό",
@@ -249,8 +248,7 @@
       about: "About", contact: "Contact", menu: "Menu", closeMenu: "Close",
       infoNav: "Information", navigation: "Navigation", categoryLabel: "Photography category",
       heroTitle: "The visible side of time.", discover: "Your stories",
-      heroLandscapeAlt: "A couple in the light of Meteora",
-      heroPortraitAlt: "A couple walking between neoclassical buildings",
+      heroImageAlt: "A couple against a dark grey wall, photographed by Lafoto",
       portraitAlt: "Portrait of the photographer behind Lafoto",
       shuffle: "Refresh photographs", more: "More photographs", behind: "Behind the lens",
       bioLead: "My interest in photography always begins with people.",
@@ -371,6 +369,7 @@
     document.querySelector('meta[name="description"]').content = text("description");
     document.querySelector('meta[property="og:title"]').content = text("pageTitle");
     document.querySelector('meta[property="og:description"]').content = text("description");
+    document.querySelector('meta[property="og:image:alt"]').content = text("heroImageAlt");
     document.querySelector('meta[property="og:locale"]').content = language === "el" ? "el_GR" : "en_GB";
     document.querySelector('meta[property="og:locale:alternate"]').content = language === "el" ? "en_GB" : "el_GR";
     document.querySelector('meta[name="twitter:title"]').content = text("pageTitle");
