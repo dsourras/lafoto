@@ -222,7 +222,7 @@
       about: "Σχετικά", contact: "Επικοινωνία", menu: "Μενού", closeMenu: "Κλείσιμο",
       infoNav: "Πληροφορίες", navigation: "Πλοήγηση", categoryLabel: "Κατηγορία φωτογραφιών",
       heroTitle: "Φωτογράφος στη Λάρισα",
-      heroServices: "Φωτογράφιση και βιντεοσκόπηση γάμου και βάφτισης",
+      heroServices: "Φωτογράφιση και κινηματογράφηση γάμου και βάπτισης",
       serviceKicker: "Η δουλειά μας",
       serviceTitle: "Γάμοι και βαφτίσεις σε όλη την Ελλάδα",
       serviceIntro: "Στη Lafoto αναλαμβάνουμε τη φωτογράφιση και τη βιντεοσκόπηση της ημέρας σας, από τις προετοιμασίες του γάμου έως τη δεξίωση και από το μυστήριο της βάφτισης έως τα οικογενειακά πορτρέτα. Με έδρα τη Λάρισα, καλύπτουμε εκδηλώσεις στην ηπειρωτική Ελλάδα και στα νησιά.",
@@ -249,7 +249,13 @@
       bioTwo: "Οι σπουδές μου στον Ευρωπαϊκό Πολιτισμό με έφεραν κοντά στην ιστορία της τέχνης και σε μια βαθύτερη κατανόηση της εικόνας. Η σχέση φωτός και σκιάς, η σύνθεση και ο τρόπος με τον οποίο ένα έργο συνομιλεί με την εποχή του έγιναν μέρος της φωτογραφικής μου ματιάς.",
       bioThree: "Δουλεύω διακριτικά, παρατηρώντας τον ρυθμό της ημέρας και δίνοντας χώρο στις στιγμές να συμβούν. Αναζητώ εικόνες με αισθητική συνοχή, που να διατηρούν όχι μόνο την όψη μιας στιγμής, αλλά και το βίωμά της.",
       meet: "Ας γνωριστούμε", contactTitle: "Μια πρώτη\nσυνομιλία.",
-      formTitle: "Για την ημέρα σας.", formExternal: "Πάρε προσφορά",
+      formTitle: "Στείλτε μας μήνυμα", formExternal: "Πάρε προσφορά",
+      navArticles: "Άρθρα", socialNav: "Κοινωνικά δίκτυα", discoverNav: "Περισσότερα από τη Lafoto",
+      formName: "Ονοματεπώνυμο", formEmail: "Email", formMessage: "Μήνυμα", formSend: "Αποστολή μηνύματος",
+      formSending: "Αποστολή…", formSent: "Το μήνυμά σας στάλθηκε. Ευχαριστούμε!",
+      formInvalid: "Ελέγξτε το ονοματεπώνυμο, το email και το μήνυμά σας.",
+      formWait: "Περιμένετε λίγο και δοκιμάστε ξανά.",
+      formError: "Δεν επιβεβαιώθηκε η αποστολή. Δοκιμάστε ξανά ή γράψτε μας στο email παραπάνω.",
       phone: "Τηλέφωνο", message: "Στείλτε ένα μήνυμα ↗", location: "Νικηφόρου Μανδηλαρά 1, 412 22 Λάρισα",
       terms: "Όροι χρήσης", privacy: "Πολιτική απορρήτου", legalNav: "Νομικές πληροφορίες",
       backTop: "Επιστροφή επάνω", viewer: "Προβολή φωτογραφίας", close: "Κλείσιμο",
@@ -258,14 +264,14 @@
       loading: "Φόρτωση φωτογραφίας…", loadError: "Η φωτογραφία δεν είναι διαθέσιμη αυτή τη στιγμή.",
       photo: "Φωτογραφία", open: "Προβολή", shown: "φωτογραφίες",
       pageTitle: "Φωτογράφος στη Λάρισα για Γάμο & Βάφτιση | Lafoto",
-      description: "Φωτογράφος στη Λάρισα για γάμο και βάφτιση. Η Lafoto αναλαμβάνει φωτογράφιση και βιντεοσκόπηση σε όλη την Ελλάδα. Δείτε τη δουλειά μας και ζητήστε προσφορά."
+      description: "Φωτογράφος στη Λάρισα για γάμο και βάφτιση. Η Lafoto αναλαμβάνει φωτογράφιση και κινηματογράφηση σε όλη την Ελλάδα. Δείτε τη δουλειά μας και ζητήστε προσφορά."
     },
     en: {
       skip: "Skip to photographs", wedding: "Wedding", christening: "Christening",
       about: "About", contact: "Contact", menu: "Menu", closeMenu: "Close",
       infoNav: "Information", navigation: "Navigation", categoryLabel: "Photography category",
       heroTitle: "Photographer in Larissa",
-      heroServices: "Wedding and christening photography and films",
+      heroServices: "Wedding and christening photography & films",
       serviceKicker: "Our work",
       serviceTitle: "Weddings and christenings across Greece",
       serviceIntro: "Lafoto photographs and films your day, from wedding preparations to the reception and from the christening ceremony to family portraits. Based in Larissa, we work across mainland Greece and the islands.",
@@ -291,7 +297,13 @@
       bioTwo: "My studies in European Culture brought me closer to art history and a deeper understanding of images. The relationship between light and shadow, composition, and the way a work of art speaks to its time have all become part of how I see as a photographer.",
       bioThree: "I work discreetly, observing the rhythm of the day and leaving room for moments to unfold. I look for a visual coherence that preserves not only how a moment looked, but how it was experienced.",
       meet: "Let's meet", contactTitle: "A first\nconversation.",
-      formTitle: "About your day.", formExternal: "Get a quote",
+      formTitle: "Send us a message", formExternal: "Get a quote",
+      navArticles: "Journal", socialNav: "Social media", discoverNav: "More from Lafoto",
+      formName: "Full name", formEmail: "Email", formMessage: "Message", formSend: "Send message",
+      formSending: "Sending…", formSent: "Your message was sent. Thank you!",
+      formInvalid: "Please check your name, email and message.",
+      formWait: "Please wait a moment and try again.",
+      formError: "Delivery could not be confirmed. Please try again or email us at the address above.",
       phone: "Phone", message: "Send a message ↗", location: "1 Nikiforou Mandilara, 412 22 Larissa, Greece",
       terms: "Terms & Conditions", privacy: "Privacy Policy", legalNav: "Legal information",
       backTop: "Back to top", viewer: "Photograph viewer", close: "Close",
@@ -590,6 +602,64 @@
   matchMedia("(min-width: 761px)").addEventListener("change", event => {
     if (event.matches) setMenu(false);
   });
+
+  const contactForm = document.getElementById("studioContactForm");
+  if (contactForm) {
+    const button = contactForm.querySelector('button[type="submit"]');
+    const status = document.getElementById("studioContactStatus");
+    let lastSubmission = null;
+    const showStatus = key => {
+      status.dataset.i18n = key;
+      status.textContent = text(key);
+    };
+
+    contactForm.addEventListener("submit", async event => {
+      event.preventDefault();
+      if (button.disabled) return;
+      const fields = new FormData(contactForm);
+      const values = {
+        name: String(fields.get("name") ?? "").trim(),
+        email: String(fields.get("email") ?? "").trim(),
+        message: String(fields.get("message") ?? "").trim(),
+        website: String(fields.get("website") ?? "")
+      };
+      if (!values.name || !values.email || !values.message) {
+        showStatus("formInvalid");
+        return;
+      }
+      const signature = JSON.stringify(values);
+      if (lastSubmission?.signature !== signature) {
+        lastSubmission = { signature, id: crypto.randomUUID() };
+      }
+
+      button.disabled = true;
+      showStatus("formSending");
+      try {
+        const response = await fetch(contactForm.action, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ ...values, id: lastSubmission.id }),
+          signal: typeof AbortSignal.timeout === "function" ? AbortSignal.timeout(20000) : undefined
+        });
+        const result = await response.json();
+        if (response.ok && result.status === "sent") {
+          contactForm.reset();
+          lastSubmission = null;
+          showStatus("formSent");
+        } else if (response.status === 400) {
+          showStatus("formInvalid");
+        } else if (response.status === 429) {
+          showStatus("formWait");
+        } else {
+          showStatus("formError");
+        }
+      } catch {
+        showStatus("formError");
+      } finally {
+        button.disabled = false;
+      }
+    });
+  }
 
   document.getElementById("year").textContent = String(new Date().getFullYear());
   renderGallery();
