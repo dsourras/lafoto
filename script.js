@@ -247,7 +247,7 @@
       bioLead: "Το ενδιαφέρον μου για τη φωτογραφία ξεκινά πάντα από τους ανθρώπους.",
       bioOne: "Η διαδρομή μου στη φωτογραφία ξεκίνησε γύρω στο 1995. Οι γάμοι και οι οικογενειακές ιστορίες που ακολούθησαν με έμαθαν να παρατηρώ πέρα από το προφανές: τις σχέσεις, τις χειρονομίες, τις μικρές μεταβολές μιας έκφρασης.",
       bioTwo: "Οι σπουδές μου στον Ευρωπαϊκό Πολιτισμό με έφεραν κοντά στην ιστορία της τέχνης και σε μια βαθύτερη κατανόηση της εικόνας. Η σχέση φωτός και σκιάς, η σύνθεση και ο τρόπος με τον οποίο ένα έργο συνομιλεί με την εποχή του έγιναν μέρος της φωτογραφικής μου ματιάς.",
-      bioThree: "Δουλεύω διακριτικά, παρατηρώντας τον ρυθμό της ημέρας και δίνοντας χώρο στις στιγμές να συμβούν. Αναζητώ εικόνες με αισθητική συνοχή, που να διατηρούν όχι μόνο την όψη μιας στιγμής, αλλά και το βίωμά της.",
+      bioThree: "Στα πορτρέτα δουλεύω το φως και τη σύνθεση με editorial ματιά. Στην κάλυψη της ημέρας ακολουθώ τον φυσικό της ρυθμό και καταγράφω διακριτικά τις χειρονομίες και τις αντιδράσεις που λένε τη δική σας ιστορία.",
       meet: "Ας γνωριστούμε", contactTitle: "Μια πρώτη\nσυνομιλία.",
       formTitle: "Στείλτε μας μήνυμα", formExternal: "Πάρε προσφορά",
       navArticles: "Άρθρα", socialNav: "Κοινωνικά δίκτυα", discoverNav: "Περισσότερα από τη Lafoto",
@@ -264,7 +264,7 @@
       loading: "Φόρτωση φωτογραφίας…", loadError: "Η φωτογραφία δεν είναι διαθέσιμη αυτή τη στιγμή.",
       photo: "Φωτογραφία", open: "Προβολή", shown: "φωτογραφίες",
       pageTitle: "Φωτογράφος στη Λάρισα για Γάμο & Βάφτιση | Lafoto",
-      description: "Φωτογράφος στη Λάρισα για γάμο και βάφτιση. Η Lafoto αναλαμβάνει φωτογράφιση και κινηματογράφηση σε όλη την Ελλάδα. Δείτε τη δουλειά μας και ζητήστε προσφορά."
+      description: "Φωτογράφος στη Λάρισα για γάμο και βάπτιση. Editorial και documentary φωτογράφιση και κινηματογράφηση από τη Lafoto, με κάλυψη σε όλη την Ελλάδα."
     },
     en: {
       skip: "Skip to photographs", wedding: "Wedding", christening: "Christening",
@@ -295,7 +295,7 @@
       bioLead: "My interest in photography always begins with people.",
       bioOne: "My journey in photography began around 1995. The weddings and family stories that followed taught me to look beyond the obvious: at relationships, gestures and the subtle shifts in an expression.",
       bioTwo: "My studies in European Culture brought me closer to art history and a deeper understanding of images. The relationship between light and shadow, composition, and the way a work of art speaks to its time have all become part of how I see as a photographer.",
-      bioThree: "I work discreetly, observing the rhythm of the day and leaving room for moments to unfold. I look for a visual coherence that preserves not only how a moment looked, but how it was experienced.",
+      bioThree: "I bring an editorial eye to portraiture, shaping light and composition with care. Throughout the day I follow its natural rhythm, documenting the gestures and reactions that make it yours.",
       meet: "Let's meet", contactTitle: "A first\nconversation.",
       formTitle: "Send us a message", formExternal: "Get a quote",
       navArticles: "Journal", socialNav: "Social media", discoverNav: "More from Lafoto",
@@ -312,7 +312,7 @@
       loading: "Loading photograph…", loadError: "This photograph is currently unavailable.",
       photo: "Photograph", open: "View", shown: "photographs",
       pageTitle: "Wedding & Christening Photographer in Larissa | Lafoto",
-      description: "Lafoto offers wedding and christening photography and videography. Based in Larissa, we cover celebrations across Greece."
+      description: "Editorial and documentary wedding and christening photography and films by Lafoto. Based in Larissa, we cover celebrations across Greece."
     }
   };
 
