@@ -7,6 +7,8 @@
   <style>
     :root { color-scheme: light; font-family: system-ui, sans-serif; color: #242323; background: #faf9f7; }
     main { max-width: 46rem; margin: auto; padding: 2rem 1.25rem 4rem; line-height: 1.6; }
+    header nav { display: flex; align-items: center; gap: 1.5rem; }
+    .reading-brand img { display: block; width: 116px; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
     h1, h2 { font-family: Georgia, serif; line-height: 1.2; }
     h1 { font-size: clamp(2rem, 6vw, 3rem); }
     h2 { margin-top: 1.7em; }
@@ -16,7 +18,9 @@
 </head>
 <body>
 <main>
-  <nav aria-label="Πλοήγηση"><a href="/">Lafoto</a> · <a href="#english" lang="en">English</a></nav>
+  <header>
+    <nav aria-label="Πλοήγηση"><a class="reading-brand" href="/" aria-label="Αρχική Lafoto"><img src="/images/logo-640.webp" width="640" height="640" alt="Lafoto Visual Essence"></a><a href="#english" lang="en">English</a></nav>
+  </header>
   <h1>Social Reels Publisher</h1>
   <p>Πολιτική απορρήτου για τη σύνδεση με το Pinterest · Ενημέρωση 10 Δεκεμβρίου 2026</p>
   <h2>Ποιος χρησιμοποιεί την εφαρμογή</h2>
