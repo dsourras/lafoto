@@ -7,7 +7,7 @@
 }
 .books-main h1 { font-size: clamp(40px, 7vw, 86px); }
 .books-intro { max-width: 720px; margin-bottom: clamp(42px, 7vw, 88px); }
-.books-intro p { max-width: 50ch; font-size: clamp(15px, 2vw, 18px); margin-block: 18px 22px; }
+.books-categories { margin-top: 16px; }
 .books-categories, .book-end { display: flex; flex-wrap: wrap; gap: 8px 26px; }
 .books-categories a, .book-end a, .book-back {
   display: inline-flex;
@@ -68,7 +68,6 @@
   background: #eeeae2;
   box-shadow: 0 8px 26px rgb(34 24 12 / 8%);
 }
-.book-spread figcaption { margin-top: 10px; text-align: center; color: #56534e; }
 .book-end { justify-content: center; padding-top: 12px; border-top: 1px solid var(--line); }
 .book-zoom {
   width: min(100% - 24px, 1350px);
@@ -87,4 +86,3 @@
   .books-grid { grid-template-columns: 1fr; }
   .books-main .book-card-text { padding: 16px; }
 }
-
