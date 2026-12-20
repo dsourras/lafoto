@@ -233,3 +233,6 @@ h1, h2 { margin: 0; font-family: var(--serif); font-weight: 400; }
 .reading-page .reading-cta { margin-top: 44px; padding-top: 26px; border-top: 1px solid var(--line); }
 .reading-footer { border-top: 1px solid var(--line); padding-block: 24px 40px; }
 @media (max-width: 760px) { .service-overview { grid-template-columns: 1fr; gap: 16px; } }
+
+.reading-page > .reading-nav { gap: 6px 12px; margin-bottom: 22px; color: var(--muted); font-size: 13px; }
+.reading-page > .reading-nav > :not(:first-child)::before { content: "›"; display: inline-block; padding-right: 12px; text-decoration: none; }
