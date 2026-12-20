@@ -8,10 +8,11 @@
       "christening": "Βάφτιση",
       "infoNav": "Πληροφορίες",
       "about": "Σχετικά",
-      "navArticles": "Άρθρα",
+      "navStories": "Ιστορίες",
+      "navRegions": "Περιοχές",
+      "navBlog": "Blog",
       "contact": "Επικοινωνία",
-      "menu": "Μενού",
-      "navigation": "Πλοήγηση",
+      "navigation": "Κύρια πλοήγηση",
       "heroImageAlt": "Το ζευγάρι μπροστά σε έναν σκούρο γκρι τοίχο, φωτογραφία Lafoto",
       "heroTitle": "Φωτογραφία και κινηματογράφηση",
       "heroLocation": "Λάρισα, Ελλάδα",
@@ -36,7 +37,6 @@
       "backTop": "Επιστροφή επάνω",
       "pageTitle": "Φωτογράφος στη Λάρισα για Γάμο & Βάφτιση | Lafoto",
       "description": "Φωτογράφος στη Λάρισα για γάμο και βάπτιση. Editorial και documentary φωτογράφιση και κινηματογράφηση από τη Lafoto, με κάλυψη σε όλη την Ελλάδα.",
-      "closeMenu": "Κλείσιμο",
       "formInvalid": "Ελέγξτε το ονοματεπώνυμο, το email και το μήνυμά σας.",
       "formSending": "Αποστολή…",
       "formSent": "Το μήνυμά σας στάλθηκε. Ευχαριστούμε!",
@@ -53,10 +53,11 @@
       "christening": "Christening",
       "infoNav": "Information",
       "about": "About",
-      "navArticles": "Journal",
+      "navStories": "Stories",
+      "navRegions": "Areas",
+      "navBlog": "Blog",
       "contact": "Contact",
-      "menu": "Menu",
-      "navigation": "Navigation",
+      "navigation": "Main navigation",
       "heroImageAlt": "The couple against a dark grey backdrop, photographed by Lafoto",
       "heroTitle": "Photography & films",
       "heroLocation": "Larissa, Greece",
@@ -81,7 +82,6 @@
       "backTop": "Back to top",
       "pageTitle": "Wedding & Christening Photographer in Larissa | Lafoto",
       "description": "Editorial and documentary wedding and christening photography and films by Lafoto. Based in Larissa, we cover celebrations across Greece.",
-      "closeMenu": "Close",
       "formInvalid": "Please check your name, email and message.",
       "formSending": "Sending…",
       "formSent": "Your message was sent. Thank you!",
@@ -93,11 +93,6 @@
       "bioThree": "I bring an editorial eye to portraiture, shaping light and composition with care. Throughout the day I follow its natural rhythm, documenting the gestures and reactions that make it yours."
     }
   };
-  const ui = {
-    menuToggle: document.getElementById("menuToggle"),
-    menu: document.getElementById("mobileMenu")
-  };
-
   function storedLanguage() {
     try {
       const saved = localStorage.getItem("lafoto-language");
@@ -132,34 +127,14 @@
     document.querySelector('meta[property="og:locale:alternate"]').content = language === "el" ? "en_GB" : "el_GR";
     document.querySelector('meta[name="twitter:title"]').content = text("pageTitle");
     document.querySelector('meta[name="twitter:description"]').content = text("description");
-    ui.menuToggle.textContent = text(ui.menu.hidden ? "menu" : "closeMenu");
     if (persist) {
       try { localStorage.setItem("lafoto-language", language); } catch { /* Browsing can continue without storage. */ }
     }
   }
 
-  function setMenu(open) {
-    ui.menu.hidden = !open;
-    ui.menuToggle.setAttribute("aria-expanded", String(open));
-    ui.menuToggle.textContent = text(open ? "closeMenu" : "menu");
-  }
-
   document.querySelectorAll("[data-language]").forEach(button => {
     button.addEventListener("click", () => setLanguage(button.dataset.language));
   });
-  ui.menuToggle.addEventListener("click", () => setMenu(ui.menu.hidden));
-  ui.menu.querySelectorAll("a").forEach(link => link.addEventListener("click", () => setMenu(false)));
-  document.addEventListener("keydown", event => {
-    if (event.key === "Escape" && !ui.menu.hidden) {
-      setMenu(false);
-      ui.menuToggle.focus();
-    }
-  });
-  const desktop = matchMedia("(min-width: 761px)");
-  desktop.addEventListener("change", event => {
-    if (event.matches) setMenu(false);
-  });
-
   const contactForm = document.getElementById("studioContactForm");
   if (contactForm) {
     const button = contactForm.querySelector('button[type="submit"]');
