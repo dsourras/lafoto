@@ -16,11 +16,13 @@
     <loc>https://lafoto.gr/fotografisi-gamou/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image><image:loc>https://lafoto.gr/images/avr-5158-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://lafoto.gr/images/mantz-3964-640.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://lafoto.gr/fotografisi-vaptisis/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image><image:loc>https://lafoto.gr/images/sak-1356-640.webp</image:loc></image:image>
+    <image:image><image:loc>https://lafoto.gr/images/sak-1317-640.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://lafoto.gr/odigos/fotografos-gamou/</loc>
@@ -37,5 +39,10 @@
   <url>
     <loc>https://lafoto.gr/blog/programma-fotografisis-gamou/</loc>
     <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://lafoto.gr/perioxes/thessaloniki/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://lafoto.gr/images/avr-5158-1280.webp</image:loc></image:image>
   </url>
 </urlset>
