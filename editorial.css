@@ -55,15 +55,15 @@
   width: var(--measure);
   margin: clamp(64px, 9vw, 148px) auto 0;
   display: grid;
-  grid-template-columns: minmax(0, 1.28fr) minmax(0, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: end;
   gap: clamp(22px, 7vw, 115px);
 }
 .editorial-work-card { display: block; min-width: 0; }
-.editorial-work-card figure { overflow: hidden; background: #ded8ce; }
+.editorial-work-card figure { aspect-ratio: 1; overflow: hidden; background: #ded8ce; }
 .editorial-work-card img { width: 100%; height: 100%; object-fit: cover; transition: transform 450ms ease; }
-.editorial-work-card:first-child figure { aspect-ratio: 5 / 4; }
-.editorial-work-card:last-child figure { aspect-ratio: 4 / 5; }
+#wedding.editorial-work-card img { object-position: 96% center; }
+#christening.editorial-work-card img { object-position: 88% center; }
 .editorial-work-card h2, .editorial-stories h2 {
   margin-top: 13px;
   font-size: clamp(32px, 4.7vw, 67px);
@@ -170,15 +170,12 @@
   .editorial-front-caption { align-items: start; flex-direction: column; }
   .editorial-front-side { display: flex; flex-wrap: wrap; align-items: center; gap: 0 20px; min-width: 0; }
   .editorial-work { gap: 26px; }
-  .editorial-work-card:first-child figure, .editorial-work-card:last-child figure { aspect-ratio: 4 / 5; }
   .editorial-stories a, .editorial-about { grid-template-columns: 1fr; }
   .editorial-stories h2 { max-width: none; }
   .editorial-site .editorial-contact { grid-template-areas: "details" "form"; grid-template-columns: 1fr; row-gap: 22px; }
 }
 @media (max-width: 520px) {
   .editorial-work { grid-template-columns: 1fr; }
-  .editorial-work-card:first-child figure, .editorial-work-card:last-child figure { aspect-ratio: 5 / 4; }
-  .editorial-work-card:last-child { width: 92%; justify-self: end; }
   .editorial-gallery-grid { columns: 1; }
 }
 @media (prefers-reduced-motion: reduce) {
