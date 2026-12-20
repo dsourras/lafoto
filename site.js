@@ -43,7 +43,7 @@
       "formError": "Δεν επιβεβαιώθηκε η αποστολή. Δοκιμάστε ξανά ή γράψτε μας στο email παραπάνω.",
       "bioLead": "Το ενδιαφέρον μου για τη φωτογραφία ξεκινά πάντα από τους ανθρώπους.",
       "bioOne": "Η διαδρομή μου στη φωτογραφία ξεκίνησε γύρω στο 1995. Οι γάμοι και οι οικογενειακές ιστορίες που ακολούθησαν με έμαθαν να παρατηρώ πέρα από το προφανές: τις σχέσεις, τις χειρονομίες, τις μικρές μεταβολές μιας έκφρασης.",
-      "bioTwo": "Οι σπουδές μου στον Ευρωπαϊκό Πολιτισμό με έφεραν κοντά στην ιστορία της τέχνης και σε μια βαθύτερη κατανόηση της εικόνας. Η σχέση φωτός και σκιάς, η σύνθεση και ο τρόπος με τον οποίο ένα έργο συνομιλεί με την εποχή του έγιναν μέρος της φωτογραφικής μου ματιάς.",
+      "bioTwo": "Οι σπουδές μου στον Ευρωπαϊκό Πολιτισμό και στην Οπτική Επικοινωνία με έφεραν κοντά στην ιστορία της τέχνης και σε μια βαθύτερη κατανόηση της εικόνας. Η σχέση φωτός και σκιάς, η σύνθεση και ο τρόπος με τον οποίο ένα έργο συνομιλεί με την εποχή του έγιναν μέρος της φωτογραφικής μου ματιάς.",
       "bioThree": "Στα πορτρέτα δουλεύω το φως και τη σύνθεση με editorial ματιά. Στην κάλυψη της ημέρας ακολουθώ τον φυσικό της ρυθμό και καταγράφω διακριτικά τις χειρονομίες και τις αντιδράσεις που λένε τη δική σας ιστορία."
     },
     "en": {
@@ -87,7 +87,7 @@
       "formError": "Delivery could not be confirmed. Please try again or email us at the address above.",
       "bioLead": "My interest in photography always begins with people.",
       "bioOne": "My journey in photography began around 1995. The weddings and family stories that followed taught me to look beyond the obvious: at relationships, gestures and the subtle shifts in an expression.",
-      "bioTwo": "My studies in European Culture brought me closer to art history and a deeper understanding of images. The relationship between light and shadow, composition, and the way a work of art speaks to its time have all become part of how I see as a photographer.",
+      "bioTwo": "My studies in European Culture and Visual Communication brought me closer to art history and a deeper understanding of images. The relationship between light and shadow, composition, and the way a work of art speaks to its time have all become part of how I see as a photographer.",
       "bioThree": "I bring an editorial eye to portraiture, shaping light and composition with care. Throughout the day I follow its natural rhythm, documenting the gestures and reactions that make it yours."
     }
   };
