@@ -37,12 +37,12 @@
         if (entry.isIntersecting) visible.add(entry.target);
         else visible.delete(entry.target);
       }
-      if (visible.size === 0) return;
+      if (visible.size === 0 || visible.has(spreads[activeSpread])) return;
       const target = Array.from(visible).reduce((first, spread) =>
         positions.get(spread) < positions.get(first) ? spread : first
       );
       showPosition(positions.get(target));
-    }, { rootMargin: "-66px 0px -65% 0px" });
+    }, { rootMargin: "-66px 0px -110px 0px" });
     spreads.forEach(spread => observer.observe(spread));
   }
 
