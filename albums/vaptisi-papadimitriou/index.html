@@ -18,8 +18,9 @@
   <meta property="og:image:alt" content="Ανδρέας και Χαρίλαος · Φωτογραφική ιστορία βάφτισης">
   <meta property="og:image:width" content="720">
   <meta property="og:image:height" content="480">
-  <link rel="stylesheet" href="/style.css?v=20261220-nav">
-  <link rel="stylesheet" href="/editorial.css?v=1">
+  <link rel="stylesheet" href="/style.css?v=menu-1">
+  <script src="/site-menu.js?v=1" defer></script>
+  <link rel="stylesheet" href="/editorial.css?v=menu-1">
   <link rel="stylesheet" href="/albums/books.css?v=2">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Αρχική","item":"https://lafoto.gr/"},{"@type":"ListItem","position":2,"name":"Ψηφιακά Books","item":"https://lafoto.gr/albums/"},{"@type":"ListItem","position":3,"name":"Ανδρέας και Χαρίλαος","item":"https://lafoto.gr/albums/vaptisi-papadimitriou/"}]}</script>
   <script src="/albums/books.js?v=2" defer></script>
@@ -28,14 +29,23 @@
   <a class="skip-link" href="#main">Μετάβαση στο περιεχόμενο</a>
   <header class="reading-header page-width">
     <a class="reading-brand" href="/" aria-label="Αρχική Lafoto"><img src="/images/logo-640.webp" width="640" height="640" alt="Lafoto Visual Essence"></a>
-    <nav class="reading-nav" aria-label="Κύρια πλοήγηση">
-      <a href="/fotografisi-gamou/">Γάμος</a>
-      <a href="/fotografisi-vaptisis/">Βάφτιση</a>
-      <a href="/albums/" aria-current="location">Ψηφιακά Books</a>
-      <a href="/perioxes/">Περιοχές</a>
-      <a href="/blog/">Blog</a>
-      <a href="/#contact">Επικοινωνία</a>
-    </nav>
+    <details class="site-menu">
+      <summary class="site-menu-toggle">
+        <span class="site-menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="sr-only">Μενού</span>
+      </summary>
+      <div class="site-menu-panel">
+        <nav aria-label="Κύρια πλοήγηση">
+          <a href="/">Αρχική</a>
+          <a href="/fotografisi-gamou/">Γάμος</a>
+          <a href="/fotografisi-vaptisis/">Βάφτιση</a>
+          <a href="/albums/" aria-current="location">Ψηφιακά Books</a>
+          <a href="/perioxes/">Περιοχές</a>
+          <a href="/blog/">Blog</a>
+          <a href="/#contact">Επικοινωνία</a>
+        </nav>
+      </div>
+    </details>
   </header>
   <main class="page-width books-main" id="main">
     

@@ -21,10 +21,11 @@
   <meta name="twitter:description" content="Photography and cinematography. Larissa, Greece.">
   <meta name="twitter:image" content="https://lafoto.gr/images/dal-3275-dark-gray-background-1536x1024-2400.webp">
   <link rel="icon" href="logo.png" type="image/png">
-  <link rel="stylesheet" href="style.css?v=20261220-contact">
+  <link rel="stylesheet" href="style.css?v=menu-1">
+  <script src="/site-menu.js?v=1" defer></script>
   <link rel="preload" as="image" href="images/dal-3275-dark-gray-background-1536x1024-1280.webp" imagesrcset="images/dal-3275-dark-gray-background-1536x1024-640.webp 640w, images/dal-3275-dark-gray-background-1536x1024-1280.webp 1280w, images/dal-3275-dark-gray-background-1536x1024-2400.webp 1536w" imagesizes="(max-width: 760px) 112.5vw, (min-width: 1944px) 1920px, calc(100vw - 24px)" fetchpriority="high">
-  <link rel="stylesheet" href="/editorial.css?v=3">
-  <script src="/site.js?v=8" defer></script>
+  <link rel="stylesheet" href="/editorial.css?v=menu-1">
+  <script src="/site.js?v=9" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -59,35 +60,32 @@
   <a class="skip-link" href="#portfolio" data-i18n="skip">Μετάβαση στις φωτογραφίες</a>
   <header class="site-header" id="top">
     <div class="header-inner">
-      <nav class="header-work" aria-label="Portfolio">
-        <a href="/fotografisi-gamou/" data-i18n="wedding">Γάμος</a>
-        <a href="/fotografisi-vaptisis/" data-i18n="christening">Βάφτιση</a>
-      </nav>
-      <a class="brand" href="#top" aria-label="Lafoto">
+      <a class="brand" href="/" aria-label="Lafoto">
         <img src="logo.png" srcset="images/logo-640.webp 640w" sizes="170px" width="170" height="130" alt="Lafoto Visual Essence">
       </a>
-      <div class="header-right">
-        <nav class="header-info" aria-label="Πληροφορίες" data-i18n-aria="infoNav">
-          <a href="/albums/" data-i18n="navStories">Ψηφιακά Books</a>
-          <a href="/perioxes/" data-i18n="navRegions">Περιοχές</a>
-          <a href="/blog/" data-i18n="navBlog">Blog</a>
-          <a href="#contact" data-i18n="contact">Επικοινωνία</a>
-        </nav>
-        <div class="language-switch" role="group" aria-label="Γλώσσα / Language">
-          <button type="button" data-language="el" aria-pressed="true" lang="el">EL</button>
-          <span aria-hidden="true">/</span>
-          <button type="button" data-language="en" aria-pressed="false" lang="en">EN</button>
+      <details class="site-menu">
+        <summary class="site-menu-toggle">
+          <span class="site-menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="sr-only" data-i18n="menuLabel">Μενού</span>
+        </summary>
+        <div class="site-menu-panel">
+          <nav aria-label="Κύρια πλοήγηση" data-i18n-aria="navigation">
+            <a href="/" aria-current="page" data-i18n="homeNav">Αρχική</a>
+            <a href="/fotografisi-gamou/" data-i18n="wedding">Γάμος</a>
+            <a href="/fotografisi-vaptisis/" data-i18n="christening">Βάφτιση</a>
+            <a href="/albums/" data-i18n="navStories">Ψηφιακά Books</a>
+            <a href="/perioxes/" data-i18n="navRegions">Περιοχές</a>
+            <a href="/blog/" data-i18n="navBlog">Blog</a>
+            <a href="#contact" data-i18n="contact">Επικοινωνία</a>
+          </nav>
+          <div class="language-switch" role="group" aria-label="Γλώσσα / Language">
+            <button type="button" data-language="el" aria-pressed="true" lang="el">EL</button>
+            <span aria-hidden="true">/</span>
+            <button type="button" data-language="en" aria-pressed="false" lang="en">EN</button>
+          </div>
         </div>
-      </div>
+      </details>
     </div>
-    <nav class="mobile-nav" aria-label="Κύρια πλοήγηση" data-i18n-aria="navigation">
-      <a href="/fotografisi-gamou/" data-i18n="wedding">Γάμος</a>
-      <a href="/fotografisi-vaptisis/" data-i18n="christening">Βάφτιση</a>
-      <a href="/albums/" data-i18n="navStories">Ψηφιακά Books</a>
-      <a href="/perioxes/" data-i18n="navRegions">Περιοχές</a>
-      <a href="/blog/" data-i18n="navBlog">Blog</a>
-      <a href="#contact" data-i18n="contact">Επικοινωνία</a>
-    </nav>
   </header>
   <main id="mainContent">
     <section class="editorial-opening" aria-labelledby="heroTitle">

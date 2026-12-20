@@ -8,7 +8,6 @@
 }
 .editorial-site .header-inner { min-height: 100px; }
 .editorial-site .brand img { width: 136px; height: 92px; object-fit: contain; }
-.editorial-site .header-work a, .editorial-site .header-info a { font-size: 13px; }
 .editorial-site .reading-header { min-height: 92px; align-items: center; padding-block: 18px; }
 .editorial-site a[aria-current="page"] { text-decoration: underline; text-underline-offset: .3em; }
 
@@ -198,7 +197,6 @@
   .editorial-site .header-inner { min-height: 96px; }
   .editorial-site .brand img { width: 105px; height: 72px; }
   .editorial-site .reading-header { gap: 8px 18px; min-height: 76px; }
-  .editorial-site .reading-header .reading-nav { gap: 8px 15px; }
   .editorial-cover { width: calc(100% - 16px); height: auto; aspect-ratio: 4 / 5; }
   .editorial-cover img { object-position: 62% center; }
   .editorial-front-caption { align-items: start; flex-direction: column; }
