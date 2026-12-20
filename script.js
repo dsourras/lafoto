@@ -249,8 +249,8 @@
       lightboxHint: "Αριστερά / δεξιά για την επόμενη εικόνα",
       loading: "Φόρτωση φωτογραφίας…", loadError: "Η φωτογραφία δεν είναι διαθέσιμη αυτή τη στιγμή.",
       photo: "Φωτογραφία", open: "Προβολή", shown: "φωτογραφίες",
-      pageTitle: "Lafoto | Φωτογραφία Γάμου & Βάφτισης, Λάρισα",
-      description: "Φωτογραφία γάμου, βάφτισης και cinematography από τη Lafoto στη Λάρισα. Ανακαλύψτε τις φωτογραφίες μας και επικοινωνήστε για τη δική σας ημέρα."
+      pageTitle: "Φωτογράφος στη Λάρισα για Γάμο & Βάφτιση | Lafoto",
+      description: "Φωτογράφος στη Λάρισα για γάμο και βάφτιση. Η Lafoto αναλαμβάνει φωτογράφιση και βιντεοσκόπηση σε όλη την Ελλάδα. Δείτε τη δουλειά μας και ζητήστε προσφορά."
     },
     en: {
       skip: "Skip to photographs", wedding: "Wedding", christening: "Christening",
@@ -283,8 +283,8 @@
       lightboxHint: "Swipe or use the arrow keys to explore",
       loading: "Loading photograph…", loadError: "This photograph is currently unavailable.",
       photo: "Photograph", open: "View", shown: "photographs",
-      pageTitle: "Lafoto | Wedding & Christening Photography, Larissa",
-      description: "Wedding and christening photography and cinematography by Lafoto in Larissa, Greece. Explore the photographs and get in touch about your day."
+      pageTitle: "Wedding & Christening Photographer in Larissa | Lafoto",
+      description: "Lafoto offers wedding and christening photography and videography. Based in Larissa, we cover celebrations across Greece."
     }
   };
 
