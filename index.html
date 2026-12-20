@@ -23,7 +23,8 @@
   <link rel="icon" href="logo.png" type="image/png">
   <link rel="stylesheet" href="style.css?v=20261220-stories">
   <link rel="preload" as="image" href="images/dal-3275-dark-gray-background-1536x1024-1280.webp" imagesrcset="images/dal-3275-dark-gray-background-1536x1024-640.webp 640w, images/dal-3275-dark-gray-background-1536x1024-1280.webp 1280w, images/dal-3275-dark-gray-background-1536x1024-2400.webp 1536w" imagesizes="(max-width: 760px) 112.5vw, (min-width: 1944px) 1920px, calc(100vw - 24px)" fetchpriority="high">
-  <script src="script.js?v=20261220-stories" defer></script>
+  <link rel="stylesheet" href="/editorial.css?v=1">
+  <script src="/site.js?v=1" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -54,13 +55,13 @@
   </script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://lafoto.gr/#website","url":"https://lafoto.gr/","name":"Lafoto","alternateName":"Lafoto Visual Essence","publisher":{"@id":"https://lafoto.gr/#lafoto"},"inLanguage":["el","en"]}</script>
 </head>
-<body>
+<body class="editorial-site">
   <a class="skip-link" href="#portfolio" data-i18n="skip">Μετάβαση στις φωτογραφίες</a>
   <header class="site-header" id="top">
     <div class="header-inner">
       <nav class="header-work" aria-label="Portfolio">
-        <a href="/fotografisi-gamou/" data-category="wedding" data-i18n="wedding">Γάμος</a>
-        <a href="/fotografisi-vaptisis/" data-category="christening" data-i18n="christening">Βάφτιση</a>
+        <a href="/fotografisi-gamou/" data-i18n="wedding">Γάμος</a>
+        <a href="/fotografisi-vaptisis/" data-i18n="christening">Βάφτιση</a>
       </nav>
       <a class="brand" href="#top" aria-label="Lafoto">
         <img src="logo.png" srcset="images/logo-640.webp 640w" sizes="170px" width="170" height="130" alt="Lafoto Visual Essence">
@@ -86,84 +87,55 @@
     </nav>
   </header>
   <main id="mainContent">
-    <section class="hero" aria-labelledby="heroTitle">
-      <figure class="hero-image">
-        <img src="images/dal-3275-dark-gray-background-1536x1024-1280.webp" srcset="images/dal-3275-dark-gray-background-1536x1024-640.webp 640w, images/dal-3275-dark-gray-background-1536x1024-1280.webp 1280w, images/dal-3275-dark-gray-background-1536x1024-2400.webp 1536w" sizes="(max-width: 760px) 112.5vw, (min-width: 1944px) 1920px, calc(100vw - 24px)" width="1536" height="1024" fetchpriority="high" alt="Το ζευγάρι μπροστά σε έναν σκούρο γκρι τοίχο, φωτογραφία Lafoto" data-i18n-alt="heroImageAlt">
+    <section class="editorial-opening" aria-labelledby="heroTitle">
+      <figure class="editorial-cover">
+        <img src="/images/dal-3275-dark-gray-background-1536x1024-1280.webp" srcset="/images/dal-3275-dark-gray-background-1536x1024-640.webp 640w, /images/dal-3275-dark-gray-background-1536x1024-1280.webp 1280w, /images/dal-3275-dark-gray-background-1536x1024-2400.webp 1536w" sizes="(max-width: 760px) calc(100vw - 16px), min(calc(100vw - 24px), 1660px)" width="1536" height="1024" alt="Το ζευγάρι μπροστά σε έναν σκούρο γκρι τοίχο, φωτογραφία Lafoto" data-i18n-alt="heroImageAlt" fetchpriority="high">
       </figure>
-      <div class="hero-caption page-width">
-        <div class="hero-caption-title">
-          <h1 id="heroTitle" data-i18n="heroTitle">Φωτογράφος στη Λάρισα</h1>
-          <p class="hero-identity" lang="en">Editorial &amp; Documentary</p>
+      <div class="editorial-front-caption">
+        <div>
+          <p class="editorial-style-line" lang="en">Editorial &amp; Documentary</p>
+          <h1 id="heroTitle" data-i18n="heroTitle">Φωτογραφία και κινηματογράφηση</h1>
         </div>
-        <div class="hero-caption-side">
-          <p data-i18n="heroServices">Φωτογράφιση και κινηματογράφηση γάμου και βάπτισης</p>
-          <div class="hero-links">
-            <a class="text-link hero-quote" href="https://prosfora.lafoto.gr/"><span data-i18n="formExternal">Πάρε προσφορά</span><span aria-hidden="true">↗</span></a>
-            <a class="text-link" href="#portfolio"><span data-i18n="discover">Οι ιστορίες σας</span><span aria-hidden="true">↘</span></a>
-          </div>
+        <div class="editorial-front-side">
+          <p data-i18n="heroLocation">Λάρισα, Ελλάδα</p>
+          <a class="editorial-link" href="https://prosfora.lafoto.gr/" data-i18n="quoteShort">Προσφορά</a>
         </div>
       </div>
     </section>
-    <section class="portfolio-section page-width" id="portfolio" aria-labelledby="portfolioTitle">
-      <div class="portfolio-heading">
-        <div>
-          <p class="section-index" lang="en">Selected photographs</p>
-          <h2 id="portfolioTitle" data-i18n="wedding">Γάμος</h2>
-        </div>
-        <div class="portfolio-tools">
-          <div class="category-switch" role="group" aria-label="Κατηγορία φωτογραφιών" data-i18n-aria="categoryLabel">
-            <button type="button" data-filter="wedding" aria-pressed="true" data-i18n="wedding">Γάμος</button>
-            <button type="button" data-filter="christening" aria-pressed="false" data-i18n="christening">Βάφτιση</button>
-          </div>
-          <button class="shuffle-button" id="reshuffleBtn" type="button" aria-label="Ανανέωση φωτογραφιών" data-i18n-aria="shuffle"><span aria-hidden="true">↻</span></button>
-        </div>
-      </div>
-      <div class="gallery" id="portfolioGrid"></div>
-      <p class="sr-only" id="galleryStatus" role="status" aria-live="polite"></p>
-      <div class="gallery-end">
-        <button class="text-link load-more" id="loadMore" type="button" hidden><span data-i18n="more">Περισσότερες φωτογραφίες</span><span aria-hidden="true">↓</span></button>
-      </div>
-      <noscript>
-        <div class="gallery-fallback">
-          <a href="avr-5158.jpg"><img src="images/avr-5158-1280.webp" alt="Lafoto wedding photography" width="1280" height="853" loading="lazy"></a>
-          <a href="mantz-3964.jpg"><img src="images/mantz-3964-640.webp" alt="Lafoto wedding portrait" width="640" height="960" loading="lazy"></a>
-          <a href="sak-1356.jpg"><img src="images/sak-1356-640.webp" alt="Lafoto christening photography" width="640" height="960" loading="lazy"></a>
-        </div>
-      </noscript>
-      <a class="portfolio-story-feature" href="/albums/">
-        <span data-i18n="storyCollection">Ιστορίες σε σελίδες</span>
+    <section class="editorial-work" id="portfolio" aria-label="Portfolio">
+      <a class="editorial-work-card" href="/fotografisi-gamou/" id="wedding">
+        <figure><img src="/images/vol-3942-640.webp" srcset="/images/vol-3942-640.webp 640w, /images/vol-3942-1280.webp 1280w, /images/vol-3942-2400.webp 2400w" sizes="(max-width: 520px) 90vw, 48vw" width="6000" height="4000" alt="" loading="lazy" decoding="async"></figure>
+        <h2 data-i18n="wedding">Γάμος</h2>
+      </a>
+      <a class="editorial-work-card" href="/fotografisi-vaptisis/" id="christening">
+        <figure><img src="/images/sak-1317-640.webp" srcset="/images/sak-1317-640.webp 640w, /images/sak-1317-1280.webp 1280w, /images/sak-1317-2400.webp 2400w" sizes="(max-width: 520px) 90vw, 48vw" width="6000" height="4000" alt="" loading="lazy" decoding="async"></figure>
+        <h2 data-i18n="christening">Βάπτιση</h2>
+      </a>
+    </section>
+    <section class="editorial-stories" aria-labelledby="storiesHeading">
+      <a href="/albums/">
+        <h2 id="storiesHeading" data-i18n="storyCollection">Ιστορίες σε σελίδες</h2>
         <img src="/assets/books/dimitris-rafailia/001-002.webp" alt="" width="2160" height="720" loading="lazy" decoding="async">
       </a>
     </section>
-    <section class="about-section page-width" id="about" aria-labelledby="aboutTitle">
-      <figure class="about-portrait">
-        <img src="Sourras.jpg" srcset="images/Sourras-640.webp 640w, images/Sourras-1280.webp 1280w" sizes="(max-width: 700px) 90vw, 40vw" width="1299" height="1299" alt="Πορτρέτο του φωτογράφου της Lafoto" data-i18n-alt="portraitAlt" loading="lazy" decoding="async">
-      </figure>
-      <div class="about-copy">
-        <p class="section-index" data-i18n="behind">Πίσω από τον φακό</p>
+    <section class="editorial-about" id="about" aria-labelledby="aboutTitle">
+      <img src="/images/Sourras-640.webp" srcset="/images/Sourras-640.webp 640w, /images/Sourras-1280.webp 1280w" sizes="(max-width: 760px) 90vw, 38vw" width="1299" height="1299" alt="Δημήτρης Σούρρας" data-i18n-alt="portraitAlt" loading="lazy" decoding="async">
+      <div>
         <h2 id="aboutTitle">Dimitris Sourras</h2>
-        <p class="about-lead" data-i18n="bioLead">Το ενδιαφέρον μου για τη φωτογραφία ξεκινά πάντα από τους ανθρώπους.</p>
-        <p data-i18n="bioOne">Η διαδρομή μου στη φωτογραφία ξεκίνησε γύρω στο 1995. Οι γάμοι και οι οικογενειακές ιστορίες που ακολούθησαν με έμαθαν να παρατηρώ πέρα από το προφανές: τις σχέσεις, τις χειρονομίες, τις μικρές μεταβολές μιας έκφρασης.</p>
-        <p data-i18n="bioTwo">Οι σπουδές μου στον Ευρωπαϊκό Πολιτισμό με έφεραν κοντά στην ιστορία της τέχνης και σε μια βαθύτερη κατανόηση της εικόνας. Η σχέση φωτός και σκιάς, η σύνθεση και ο τρόπος με τον οποίο ένα έργο συνομιλεί με την εποχή του έγιναν μέρος της φωτογραφικής μου ματιάς.</p>
-        <p data-i18n="bioThree">Στα πορτρέτα δουλεύω το φως και τη σύνθεση με editorial ματιά. Στην κάλυψη της ημέρας ακολουθώ τον φυσικό της ρυθμό και καταγράφω διακριτικά τις χειρονομίες και τις αντιδράσεις που λένε τη δική σας ιστορία.</p>
-        <a class="text-link about-link" href="#contact"><span data-i18n="meet">Ας γνωριστούμε</span><span aria-hidden="true">↗</span></a>
+        <p data-i18n="bioShort">Δουλεύω με το φως και αφήνω τις στιγμές να συμβούν.</p>
+        <a class="editorial-link" href="#contact" data-i18n="meet">Ας γνωριστούμε</a>
       </div>
     </section>
-    <section class="contact-section page-width" id="contact" aria-labelledby="contactTitle">
-      <div class="contact-heading">
-        <p class="section-index" data-i18n="contact">Επικοινωνία</p>
-        <h2 id="contactTitle" data-i18n="contactTitle">Μια πρώτη<br>συνομιλία.</h2>
-      </div>
-      <div class="contact-details">
-        <a class="contact-email" href="mailto:lafotostudio2025@gmail.com">lafotostudio2025@gmail.com<span aria-hidden="true">↗</span></a>
-        <div class="contact-row"><span data-i18n="phone">Τηλέφωνο</span><a href="tel:+306936897702">693 689 7702</a></div>
-        <p class="contact-location" data-i18n="location">Νικηφόρου Μανδηλαρά 1, 412 22 Λάρισα</p>
-      </div>
-      <div class="contact-form" aria-labelledby="contactFormTitle">
-        <div class="contact-form-heading">
-          <h3 id="contactFormTitle" data-i18n="formTitle">Στείλτε μας μήνυμα</h3>
-          <a class="text-link" href="https://prosfora.lafoto.gr/"><span data-i18n="formExternal">Πάρε προσφορά</span><span aria-hidden="true">↗</span></a>
+    <section class="contact-section editorial-contact page-width" id="contact" aria-labelledby="contactTitle">
+      <div class="contact-side">
+        <h2 id="contactTitle" data-i18n="contact">Επικοινωνία</h2>
+        <div class="contact-details">
+          <a class="contact-email" href="mailto:lafotostudio2025@gmail.com">lafotostudio2025@gmail.com</a>
+          <div class="contact-row"><span data-i18n="phone">Τηλέφωνο</span><a href="tel:+306936897702">693 689 7702</a></div>
+          <p class="contact-location" data-i18n="location">Νικηφόρου Μανδηλαρά 1, 412 22 Λάρισα</p>
         </div>
+      </div>
+      <div class="contact-form">
         <form id="studioContactForm" class="studio-contact-form" action="https://prosfora.lafoto.gr/api/website-contact" method="post">
           <div class="studio-contact-fields">
             <label>
@@ -207,21 +179,5 @@
     </nav>
     <a class="back-top" href="#top" aria-label="Επιστροφή επάνω" data-i18n-aria="backTop">↑</a>
   </footer>
-  <dialog class="lightbox" id="lightbox" aria-label="Προβολή φωτογραφίας" data-i18n-aria="viewer">
-    <div class="lightbox-toolbar">
-      <span class="lightbox-brand">Lafoto</span>
-      <span id="lightboxCounter" aria-live="polite"></span>
-      <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Κλείσιμο" data-i18n-aria="close">×</button>
-    </div>
-    <div class="lightbox-stage" id="lightboxStage">
-      <img id="lightboxImage" alt="" decoding="async">
-      <p class="lightbox-message" id="lightboxMessage" role="status"></p>
-    </div>
-    <div class="lightbox-bottom">
-      <button id="lightboxPrev" type="button" aria-label="Προηγούμενη φωτογραφία" data-i18n-aria="previous">←</button>
-      <span data-i18n="lightboxHint">Αριστερά / δεξιά για την επόμενη εικόνα</span>
-      <button id="lightboxNext" type="button" aria-label="Επόμενη φωτογραφία" data-i18n-aria="next">→</button>
-    </div>
-  </dialog>
 </body>
 </html>
