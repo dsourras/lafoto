@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://lafoto.gr/fotografisi-gamou/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image><image:loc>https://lafoto.gr/images/DSC09368-1280.webp</image:loc></image:image>
     <image:image><image:loc>https://lafoto.gr/images/mantz-4355-1280.webp</image:loc></image:image>
     <image:image><image:loc>https://lafoto.gr/images/il-4939-1280.webp</image:loc></image:image>
@@ -99,7 +99,7 @@
   </url>
   <url>
     <loc>https://lafoto.gr/blog/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://lafoto.gr/blog/oikogeneiakes-fotografies-vaptisis/</loc>
@@ -107,7 +107,7 @@
   </url>
   <url>
     <loc>https://lafoto.gr/blog/programma-fotografisis-gamou/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://lafoto.gr/perioxes/thessaloniki/</loc>
@@ -365,5 +365,10 @@
     <loc>https://lafoto.gr/blog/next-day-fotografisi-gamou/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image><image:loc>https://lafoto.gr/images/mantz-4355-1280.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://lafoto.gr/blog/vinteoskopisi-gamou-larisa/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image><image:loc>https://lafoto.gr/images/nat-3676-1280.webp</image:loc></image:image>
   </url>
 </urlset>
