@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://lafoto.gr/perioxes/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://lafoto.gr/fotografisi-gamou/</loc>
@@ -99,7 +99,7 @@
   </url>
   <url>
     <loc>https://lafoto.gr/blog/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://lafoto.gr/blog/oikogeneiakes-fotografies-vaptisis/</loc>
@@ -111,7 +111,7 @@
   </url>
   <url>
     <loc>https://lafoto.gr/perioxes/thessaloniki/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://lafoto.gr/images/avr-5158-1280.webp</image:loc></image:image>
   </url>
   <url>
@@ -370,5 +370,10 @@
     <loc>https://lafoto.gr/blog/vinteoskopisi-gamou-larisa/</loc>
     <lastmod>2026-12-21</lastmod>
     <image:image><image:loc>https://lafoto.gr/images/nat-3676-1280.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://lafoto.gr/blog/fotografisi-gamou-me-vrochi/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image><image:loc>https://lafoto.gr/images/volik-5095-1280.webp</image:loc></image:image>
   </url>
 </urlset>
